@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Calculator" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.Calculator" parent="Base.Theme.Calculator" />
+
+    <!-- Общие подписи -->
+    <string name="app_name">Калькулятор ЛР4</string>
+
+    <!-- Общие цвета -->
+    <color name="general_black">#FF000000</color>
+    <color name="general_main_backcolor">#FFFFFFFF</color>
+    <color name="general_theme_color">#3F51B5</color>
+    <color name="general_surface_color">#E7E7E7</color>
+
+    <color name="light_blue_400">#FF29B6F6</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_600">#FF757575</color>
+    <attr name="exampleString" format="string" />
+    <attr name="exampleDimension" format="dimension" />
+    <attr name="exampleColor" format="color" />
+    <attr name="exampleDrawable" format="color|reference" />
+</resources>

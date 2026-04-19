@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Толщины линий-->
+    <integer name="chart_grid_stroke_width">2</integer>
+    <integer name="chart_chart_stroke_width">6</integer>
+    <integer name="chart_axis_stroke_width">5</integer>
+
+    <!--Размер точек, отмечаемых на плоскости-->
+    <integer name="chart_points_stroke_width">13</integer>
+
+    <!--Цвета-->
+    <color name="chart_grid_color">#FFBDBDBD</color>
+    <color name="chart_default_chart_color">@color/general_theme_color</color>
+    <color name="chart_axis_color">#000000</color>
+    <color name="chart_default_points_color">#000000</color>
+
+    <!--Длина стороны клетки в пикселях-->
+    <integer name="chart_cage_size">30</integer>
+
+    <!--Размер подписей-->
+    <integer name="chart_labels_size">40</integer>
+
+    <!--расстояние между метками (в количестве клеток)-->
+    <integer name="chart_units_per_cage">3</integer>
+
+    <!--Максимальное расстояние между соседними точками, при котором они соединяются по умолчанию-->
+    <integer name="chart_default_break_threshold">10</integer>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <declare-styleable name="ChartView">
+        <attr name="labelsSize" format="integer"/>
+        <attr name="chartColor" format="color"/>
+        <attr name="pointsColor" format="color"/>
+        <attr name="breakThreshold" format="integer"/>
+    </declare-styleable>
+</resources>
